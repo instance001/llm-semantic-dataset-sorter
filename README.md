@@ -1,5 +1,22 @@
 # LLM Semantic Dataset Sorter
 
+## LLM Semantic Dataset Sorter at a glance
+
+**LLM Semantic Dataset Sorter is a workspace for exploring and organising a collection of data by meaning, using an AI model on your own computer.** You choose what you want to sort by and how many groups you want; the model suggests the groups and sorts the material into them.
+
+With the sorter, you can:
+
+- **Explore your own material** from text files, folders, or structured datasets, choosing which fields to include where supported.
+- **Choose what matters for the sort**, such as topic, code, a style of reasoning, or a question of your own.
+- **Set the number of groups** and see the model's assessment of whether that number suits the material before deciding how to proceed.
+- **See how the groups were formed** and compare a plan based on a sample of your data with one created before the model sees it.
+- **Keep the sort consistent** with a group plan that stays fixed during a run, plus a separate group for material that does not fit cleanly.
+- **Review and compare results** with notes, saved snapshots, and exports you can use in other tools.
+
+Together, these features help you find patterns, examine how different ways of grouping change the picture, and take a more organised dataset into your next project. You supply a compatible local model and supporting components; the results are suggestions to review, not guaranteed judgments.
+
+**Your data. Your question. A clearer view.**
+
 Local semantic dataset sorting with a GGUF LLM, a Rust backend, and a web-native dashboard.
 
 ## License
